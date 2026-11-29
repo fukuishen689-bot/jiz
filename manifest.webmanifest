@@ -1,0 +1,1 @@
+{"name":"明账 · 个人债务与周转记账","short_name":"明账","description":"专为网贷与信用卡借新还旧设计的离线个人债务记账本","start_url":"./","display":"standalone","background_color":"#f8fafc","theme_color":"#0f172a","lang":"en","scope":"./","orientation":"portrait","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
